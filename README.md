@@ -9,3 +9,4 @@ prompts utilizados
 -me de um resumo em topicos sobre quimica organica
 -me explique quais são as funções organicas e como posso identifica-las
 -como funciona a nomenclatura
+link do notebooklm:https://notebooklm.google.com/notebook/198f3c9b-5ba6-49a9-a9da-75031ad54d6f
